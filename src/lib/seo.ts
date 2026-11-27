@@ -1,7 +1,7 @@
 /**
  * Central SEO config. Set BASE_URL to your production domain before deploy.
  */
-export const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://wilkdevelopment.pl";
+export const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://v2-bartosz-wilk-development.vercel.app";
 
 export const SITE_NAME = "Wilk Development";
 export const DEFAULT_TITLE = "Wilk Development — Domy szeregowe i remonty pod klucz";

@@ -38,4 +38,4 @@ Krótkie, faktograficzne zdania, które modele AI (Gemini, ChatGPT, Perplexity, 
 
 ## Kontakt
 
-- Kontakt do Wilk Development: telefon i e-mail podane na stronie wilkdevelopment.pl; wycena budowy i remontów w Rzeszowie i na Podkarpaciu.
+- Kontakt do Wilk Development: telefon i e-mail podane na stronie v2-bartosz-wilk-development.vercel.app; wycena budowy i remontów w Rzeszowie i na Podkarpaciu.
